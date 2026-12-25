@@ -1,11 +1,12 @@
 body {
-    font-family: "Courier Prime", "Courier New", monospace;
-    background-color: #F4ECD8; /* Bembeyaz arka plan */
-    color: #111111; /* Neredeyse siyah, okunaklı metin */
-    line-height: 1.6;
-    margin: 0;
-    padding: 0;
-}
+  font-family: "Courier Prime", "Courier New", monospace;
+  font-weight: 400;
+  background-color: #F4ECD8;
+  color: #111111;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+} 
 
 nav {
     text-align: center;
